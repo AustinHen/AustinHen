@@ -1,5 +1,5 @@
 ## Hi, I'm Austin 
-I am a Computer Science graduate from UMass Amherst   
+I a DevOps engineer at Epic   
 
 Here is some code that I wrote. Click on the links to read more detailed project descriptions. 
 
